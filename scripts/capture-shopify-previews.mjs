@@ -5,10 +5,6 @@ const previews = [
   {
     url: 'https://schaefer-and-companions.art/',
     output: 'images/website-previews/schaefer-and-companions.webp'
-  },
-  {
-    url: 'https://hardingwatch.com/',
-    output: 'images/website-previews/harding-watch.webp'
   }
 ];
 
